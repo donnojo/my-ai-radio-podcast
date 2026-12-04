@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>自分専用 ずんだもんAIラジオ</title>
+    <link>https://donnojo.github.io/my-ai-radio-podcast</link>
+    <atom:link href="https://donnojo.github.io/my-ai-radio-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <language>ja</language>
+    <description>はてなブックマークの人気記事から、行動経済学・心理学・AI活用・思考整理の話題を厳選してお届けする自分専用AIラジオです。</description>
+    <itunes:author>ずんだもんAIラジオ</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://donnojo.github.io/my-ai-radio-podcast/cover.jpg" />
+    <itunes:category text="Technology" />
+    <item>
+      <title>【ずんだもんAIラジオ】AI時代の野心と学び方・行動経済学と心理学から見る4つの話題</title>
+      <description>はてなブックマークの注目記事から厳選した話題を、ずんだもんがお届けする自分専用AIラジオです。</description>
+      <guid isPermaLink="false">ai-radio-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 07:26:03 +0900</pubDate>
+      <enclosure url="https://donnojo.github.io/my-ai-radio-podcast/episodes/radio_2026-12-05.mp3" length="4875309" type="audio/mpeg" />
+      <itunes:duration>05:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
