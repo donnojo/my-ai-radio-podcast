@@ -11,12 +11,12 @@
     <itunes:image href="https://donnojo.github.io/my-ai-radio-podcast/cover.jpg" />
     <itunes:category text="Technology" />
     <item>
-      <title>【ずんだもんAIラジオ】AI時代の野心と学び方・行動経済学と心理学から見る4つの話題</title>
+      <title>【ずんだもんAIラジオ】無料への慣れ・アート市場・耐量子暗号・情報整理の工夫</title>
       <description>はてなブックマークの注目記事から厳選した話題を、ずんだもんがお届けする自分専用AIラジオです。</description>
       <guid isPermaLink="false">ai-radio-2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 07:26:03 +0900</pubDate>
-      <enclosure url="https://donnojo.github.io/my-ai-radio-podcast/episodes/radio_2026-12-05.mp3" length="4875309" type="audio/mpeg" />
-      <itunes:duration>05:05</itunes:duration>
+      <pubDate>Sat, 05 Dec 2026 07:41:37 +0900</pubDate>
+      <enclosure url="https://donnojo.github.io/my-ai-radio-podcast/episodes/radio_2026-12-05.mp3" length="4397229" type="audio/mpeg" />
+      <itunes:duration>04:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
